@@ -1,0 +1,30 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+.vscode/
+*.lock
+
+# Server
+server/node_modules/
+server/dist/
+server/prisma/dev.db
+server/prisma/dev.db-journal
+server/.env
+
+# macOS
+macos/Pods/
+macos/Podfile.lock
+macos/.symlinks/
+
+# iOS
+ios/Pods/
+ios/Podfile.lock
+ios/.symlinks/
+
+# General
+.DS_Store
+*.log
+*.swp
